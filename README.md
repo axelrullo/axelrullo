@@ -4,10 +4,11 @@
 <!-- ===== Sobre mí ===== -->
 ## Sobre mí
 
-- Técnico Superior en Desarrollo de Software (IES N°48, 2024-2026)
-- De Santa Fe, Argentina
-- Abierto a oportunidades como desarrollador junior
-- Trabajando ahora en **Flujo de Fondos**
+Desarrollador de software. Java, Spring Boot, Docker, SQL.
+
+📍 Luis Palacios - Santa Fe - Argentina  
+🛠️ Trabajando ahora en **Flujo de Fondos**  
+💼 Abierto a nuevas oportunidades
 
 <!-- ===== Stack ===== -->
 ## Stack
