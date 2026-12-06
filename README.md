@@ -35,7 +35,7 @@
 
 App de escritorio para gestionar el flujo de fondos en el sector financiero.
 
-> **Cheques** · **Movimietos** · **Reportes** · **Auditoria** · **Cuentas y Bancos** · **Conceptos** · **Clientes Proveedores** · **Usuarios y Rangos**
+> **Cheques** · **Movimietos** · **Reportes** · **Auditoria** · **Cuentas y Bancos** · **Conceptos** · **Clientes y Proveedores** · **Usuarios y Rangos**
 
 ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
@@ -46,7 +46,7 @@ App de escritorio para gestionar el flujo de fondos en el sector financiero.
 ## Contacto
 
 [![Portafolio](https://img.shields.io/badge/Portafolio-0b2a5b?style=for-the-badge)](TU-PORTAFOLIO)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](www.linkedin.com/in/axelrullowork)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/axelrullowork)
 
 <!-- ===== Cierre ===== -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0b2a5b&height=60&section=footer" width="100%" alt="" />
