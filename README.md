@@ -4,7 +4,7 @@
 <!-- ===== Sobre mí ===== -->
 ## Sobre mí
 
-📍 Luis Palacios - Santa Fe - Argentina  
+ 📍 Luis Palacios - Santa Fe - Argentina  
 🛠️ Trabajando ahora en **Flujo de Fondos**  
 💼 Abierto a nuevas oportunidades
 
