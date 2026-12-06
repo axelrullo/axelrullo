@@ -4,8 +4,6 @@
 <!-- ===== Sobre mí ===== -->
 ## Sobre mí
 
-Desarrollador de software. Java, Spring Boot, Docker, SQL.
-
 📍 Luis Palacios - Santa Fe - Argentina  
 🛠️ Trabajando ahora en **Flujo de Fondos**  
 💼 Abierto a nuevas oportunidades
