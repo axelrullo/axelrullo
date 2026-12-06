@@ -1,5 +1,5 @@
 <!-- ===== Banner ===== -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0b2a5b&height=160&text=Axel%20Rullo&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Técnico%20Superior%20en%20Desarrollo%20de%20Software&descSize=18&descAlignY=68" width="100%" alt="Axel Rullo" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0b2a5b&height=160&text=Axel%20Rullo&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=T%C3%A9cnico%20Superior%20en%20Desarrollo%20de%20Software&descSize=18&descAlignY=68" width="100%" alt="Axel Rullo" />
 
 <!-- ===== Sobre mí ===== -->
 ## Sobre mí
@@ -30,13 +30,13 @@
 
 <!-- ===== Proyectos ===== -->
 ## Proyectos
- 
-### [Flujo de Fondos](TU-REPO-FLUJO)
- 
+
+### [Flujo de Fondos](https://github.com/Axel-Rullo/Flujo-de-Fondos)
+
 App de escritorio para gestionar el flujo de fondos en el sector financiero.
- 
+
 > **Cheques** · **Movimietos** · **Reportes** · **Auditoria** · **Cuentas y Bancos** · **Conceptos** · **Clientes Proveedores** · **Usuarios y Rangos**
- 
+
 ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
@@ -47,7 +47,6 @@ App de escritorio para gestionar el flujo de fondos en el sector financiero.
 
 [![Portafolio](https://img.shields.io/badge/Portafolio-0b2a5b?style=for-the-badge)](TU-PORTAFOLIO)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](TU-LINKEDIN)
-[![Correo](https://img.shields.io/badge/Correo-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:axelrullowork@gmail.com)
 
 <!-- ===== Cierre ===== -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0b2a5b&height=60&section=footer" width="100%" alt="" />
