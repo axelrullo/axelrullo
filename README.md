@@ -1,10 +1,5 @@
 <!-- ===== Banner ===== -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0b2a5b&height=160&text=Axel%20Rullo&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Desarrollador%20de%20software&descSize=18&descAlignY=68" width="100%" alt="Axel Rullo" />
-
-<!-- ===== Presentación ===== -->
-<p align="center">
-  Construyo aplicaciones completas: backend con Spring Boot, interfaces con JavaScript y datos en SQL.
-</p>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0b2a5b&height=160&text=Axel%20Rullo&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Técnico%20Superior%20en%20Desarrollo%20de%20Software&descSize=18&descAlignY=68" width="100%" alt="Axel Rullo" />
 
 <!-- ===== Sobre mí ===== -->
 ## Sobre mí
@@ -22,7 +17,7 @@
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
-**Frontend y escritorio**  
+**Frontend**  
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -35,12 +30,10 @@
 
 <!-- ===== Proyectos ===== -->
 ## Proyectos
-
+ 
 | Proyecto | Qué hace | Tecnologías |
 |---|---|---|
-| [Flujo de Fondos](TU-REPO-FLUJO) | App de escritorio para gestionar el flujo de fondos | Electron, Spring Boot, Java, SQL |
-| [Almacén Simple](TU-REPO-ALMACEN) | App con API y base de datos levantadas con docker-compose | Node.js, Express, PostgreSQL, Docker |
-| [Sitio IES N°48](TU-REPO-IES) | Sitio web institucional publicado en GitHub Pages | HTML, CSS, JavaScript |
+| [Flujo de Fondos](TU-REPO-FLUJO) | App de escritorio para gestionar el flujo de fondos en el sector financiero (Cheques, Movimietos, Reportes, Auditoria, Cuentas y Bancos, Conceptos, Clientes Proveedores, Usuarios y Rangos) | Electron, Spring Boot, Java, SQLite |
 
 <!-- ===== Contacto ===== -->
 ## Contacto
