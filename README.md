@@ -46,7 +46,7 @@ App de escritorio para gestionar el flujo de fondos en el sector financiero.
 ## Contacto
 
 [![Portafolio](https://img.shields.io/badge/Portafolio-0b2a5b?style=for-the-badge)](TU-PORTAFOLIO)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](TU-LINKEDIN)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](www.linkedin.com/in/axelrullowork)
 
 <!-- ===== Cierre ===== -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0b2a5b&height=60&section=footer" width="100%" alt="" />
